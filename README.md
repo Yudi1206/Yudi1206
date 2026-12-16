@@ -1,16 +1,21 @@
-## Hi there 👋
+<h1 align="center" > Olá, eu sou o Yudi </h1>
 
-<!--
-**Yudi1206/Yudi1206** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
+<p> Sou estudante de <strong>Engenharia de Computação</strong> na <strong> Universidade Federal de Mato Grosso do Sul (UFMS) </strong> com foco em Desenvolvimento de Software, Banco de dados e forte interesse na área de CiberSegurança.</p>
+<p> Atualmente estou em busca da minha primeira oportunidade de <strong>estágio</strong> para aplicar meus conhecimentos na prática, colaborar e aprender com equipes de teconologia e evoluir profissionalmente.</p>
 
-Here are some ideas to get you started:
+## Tecnologias
+**Linguagens**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+
+**Banco de Dados**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+## Contato
+**E-mail**: ryudi1206@gmail.com
